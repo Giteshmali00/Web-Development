@@ -1,0 +1,39 @@
+/* Q1 */
+/* div{
+    height: 150px;
+    width: 300px;
+    font-size: 15px;
+    background-color: grey;
+    border: 5px dotted black;
+    margin-top: 20px;
+    margin-right: 1em;
+    margin-bottom: 40px;
+    margin-left: 2em;
+    padding: 1em;
+} */
+
+/* Q2 */
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: inline-block;
+} */
+
+/* Q3 */
+/* li{
+    display: inline;
+} */
+
+/* Box Shadow */
+div{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    background-color: green;
+    box-shadow: 2px;
+    margin: 10px auto;
+    box-shadow: 2px 2px 15px black;
+}
